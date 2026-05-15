@@ -25,7 +25,7 @@ import {
   obtenerTrabajoPorId,
 } from "../../services/trabajoService";
 
-import roccosLogo from "../../assets/roccos_logo.png";
+import roccosLogo from "../../assets/roccos_logo.PNG";
 
 const prioridades = [
   { value: "BAJA", label: "Baja" },
